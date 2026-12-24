@@ -13,15 +13,15 @@ export const site = {
     phoneDisplay: '+92 318 4018083',
   },
   director: {
-    name: 'Arslan Tariq',
+    name: 'Umair Talib',
     title: 'Director',
-    photo: '/img/leadership/aslan.jpg',
-    phone: '+923234040074',
-    phoneDisplay: '+92 323 4040074',
+    photo: '/img/leadership/umair-talib.jpg',
+    phone: '+923218326685',
+    phoneDisplay: '+92 321 8326685',
   },
   phone: '+923184018083',
   phoneDisplay: '+92 318 4018083',
-  email: 'artechsolution313@gmail.com',
+  email: 'info@artechsolutionpk.com',
 }
 
 export const telHref = `tel:${site.phone}`
