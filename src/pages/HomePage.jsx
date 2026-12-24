@@ -1,4 +1,5 @@
 import usePageTitle from '../hooks/usePageTitle'
+import LocalBusinessJsonLd from '../components/seo/LocalBusinessJsonLd'
 import HeroCarousel from '../components/sections/HeroCarousel'
 import Facts from '../components/sections/Facts'
 import About from '../components/sections/About'
@@ -16,6 +17,7 @@ export default function HomePage() {
 
   return (
     <>
+      <LocalBusinessJsonLd />
       <HeroCarousel />
       <Facts />
       <About variant="home" />
