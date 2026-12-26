@@ -27,7 +27,7 @@ export default function Team() {
                   </div>
                 </div>
                 <div className="text-center p-4">
-                  <h5 className="mb-0">{person.name}</h5>
+                  <p className="h5 mb-0">{person.name}</p>
                   <span className="text-primary">{person.title}</span>
                 </div>
               </a>

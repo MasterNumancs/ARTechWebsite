@@ -1,4 +1,4 @@
-export const siteUrl = 'https://artechsolutionpk.com'
+export const siteUrl = 'https://www.artechsolutionpk.com'
 
 export const site = {
   name: 'AR Tech Solution',
@@ -39,41 +39,49 @@ export function personWhatsAppHref(person) {
 
 export const pageSeo = {
   home: {
+    path: '/',
     title: 'CCTV & Networking Company in Lahore | AR Tech Solution',
     description:
       'AR Tech Solution: CCTV cameras, networking, IP exchange (IP PBX), laptops and computers in Lahore. Sale, installation, maintenance. Get a free quote.',
   },
   about: {
+    path: '/about',
     title: 'About AR Tech Solution | CCTV & IT Company in Lahore',
     description:
       'Meet AR Tech Solution, a Lahore company providing CCTV, networking, IP exchange and computer solutions with expert installation and reliable support.',
   },
   products: {
+    path: '/products',
     title: 'CCTV Camera Packages & Networking Equipment in Lahore',
     description:
       'Buy CCTV camera packages, networking equipment, IP exchange systems, laptops and computers in Lahore. Get a free quote today.',
   },
   service: {
+    path: '/service',
     title: 'CCTV Installation & Maintenance Services in Lahore | AR Tech',
     description:
       'Sale, expert installation, maintenance and support for CCTV, networking, IP exchange and computers in Lahore. Call or WhatsApp AR Tech Solution.',
   },
   feature: {
+    path: '/feature',
     title: 'Why Choose AR Tech Solution in Lahore',
     description:
       'AR Tech Solution combines quality CCTV, networking and computer products with expert installation and dependable support across Lahore.',
   },
   quote: {
+    path: '/quote',
     title: 'CCTV Camera Price in Lahore - Free Quote | AR Tech Solution',
     description:
       'Get a free quote and CCTV camera price in Lahore. Also networking, IP exchange, laptops and computers. Request your quote today!',
   },
   contact: {
+    path: '/contact',
     title: 'Contact AR Tech Solution | CCTV & Networking in Lahore',
     description:
       'Contact AR Tech Solution in Lahore for CCTV cameras, networking, IP exchange, laptops and computers. Call or WhatsApp today for a free quote.',
   },
   notFound: {
+    path: '/404',
     title: `Page Not Found | ${site.name}`,
     description: `The page you requested was not found on ${site.name}.`,
   },

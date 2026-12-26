@@ -12,7 +12,7 @@ export default function Facts() {
                   <div className="btn-square rounded-circle bg-primary" style={{ width: 64, height: 64 }}>
                     <i className={`fa ${fact.icon} text-white fa-lg`} aria-hidden="true"></i>
                   </div>
-                  <h1 className="display-1 mb-0 text-white-50">{fact.num}</h1>
+                  <div className="display-1 mb-0 text-white-50">{fact.num}</div>
                 </div>
                 <h3 className="h5 text-white">{fact.title}</h3>
                 <hr className="w-25" />
