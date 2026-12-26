@@ -32,7 +32,7 @@ export default function Footer({ className = 'mt-5' }) {
       <div className="container py-5">
         <div className="row g-5">
           <div className="col-lg-4 col-md-6">
-            <h5 className="text-light mb-4">AR Tech Solution</h5>
+            <p className="h5 text-light mb-4">AR Tech Solution</p>
             <p className="mb-2"><i className="fa fa-user-tie me-3"></i>{site.ceo.title} | {site.ceo.name}</p>
             <p className="mb-2">
               <i className="fa fa-phone-alt me-3"></i>
@@ -64,19 +64,19 @@ export default function Footer({ className = 'mt-5' }) {
             </div>
           </div>
           <div className="col-lg-3 col-md-6">
-            <h5 className="text-light mb-4">Products</h5>
+            <p className="h5 text-light mb-4">Products</p>
             {products.map((product) => (
               <Link key={product.id} className="btn btn-link" to={`/products#${product.id}`} onClick={(event) => focusProduct(event, product.id)}>{product.title}</Link>
             ))}
           </div>
           <div className="col-lg-2 col-md-6">
-            <h5 className="text-light mb-4">Quick Links</h5>
+            <p className="h5 text-light mb-4">Quick Links</p>
             {quickLinks.map((link) => (
               <Link key={link.to} className="btn btn-link" to={link.to} onClick={(event) => focusSection(event, link.to)}>{link.label}</Link>
             ))}
           </div>
           <div className="col-lg-3 col-md-6">
-            <h5 className="text-light mb-4">Need a quote?</h5>
+            <p className="h5 text-light mb-4">Need a quote?</p>
             <p>Tell us the product and we will confirm available brands and a price.</p>
             <Link className="btn btn-primary py-2 px-4" to="/quote">Get a Free Quote</Link>
           </div>

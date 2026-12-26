@@ -10,7 +10,7 @@ const localBusinessSchema = {
     'AR Tech Solution provides CCTV camera installation, security systems, networking solutions, Wi-Fi setup, access control, biometric systems, and IT support services in Lahore.',
   url: 'https://www.artechsolutionpk.com/',
   telephone: '+92-318-4018083',
-  email: 'artechsolution313@gmail.com',
+  email: 'info@artechsolutionpk.com',
   address: {
     '@type': 'PostalAddress',
     streetAddress: 'Aljanat Mall, 2nd Floor, Jora Pull, Zarrar Shaheed Road',

@@ -34,7 +34,7 @@ export default function About({ variant = 'home' }) {
                       <i className="fa fa-user-tie fa-lg text-primary" aria-hidden="true"></i>
                     </div>
                     <div className="ms-4">
-                      <h5 className="mb-1">{site.ceo.name}</h5>
+                      <p className="h5 mb-1">{site.ceo.name}</p>
                       <p className="fw-medium text-primary mb-0">{site.ceo.title}</p>
                     </div>
                   </div>
@@ -45,7 +45,7 @@ export default function About({ variant = 'home' }) {
                       <i className="fa fa-user-tie fa-lg text-primary" aria-hidden="true"></i>
                     </div>
                     <div className="ms-4">
-                      <h5 className="mb-1">{site.director.name}</h5>
+                      <p className="h5 mb-1">{site.director.name}</p>
                       <p className="fw-medium text-primary mb-0">{site.director.title}</p>
                     </div>
                   </div>
